@@ -1,0 +1,6 @@
+build/
+toolchain/
+firmware/
+lib/
+config.mk
+*_done
